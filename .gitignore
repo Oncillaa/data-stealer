@@ -1,0 +1,7 @@
+__pycache__/
+.vs/
+*.sln
+*.pyproj
+report_*
+passwords_*
+screenshot.png
